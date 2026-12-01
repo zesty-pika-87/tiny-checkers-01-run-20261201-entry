@@ -109,6 +109,7 @@ def sr(A,w,d,a,b):
   if bv>a:a=bv
   if a>=b:break
  fl=0 if a0<bv<b else 1 if bv>=b else 2
+ if len(TT)>250000:TT.clear()
  TT[k]=(d,bv,fl,bm[0])
  return bv
 def ch(A,w):
